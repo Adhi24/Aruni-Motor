@@ -1,0 +1,16 @@
+{
+  "name": "Aruni Motor - Pengelola Pelanggan",
+  "short_name": "Aruni Motor",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#2D1B4E",
+  "theme_color": "#2D1B4E",
+  "icons": [
+    {
+      "src": "logo-utama.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
